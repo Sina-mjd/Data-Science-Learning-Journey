@@ -16,7 +16,7 @@ Here is the track record of the topics I am currently covering or have completed
    - Core programming concepts and data structures.
 3. **[03. Data Manipulation (NumPy & Pandas)](./03_NumPy_and_Pandas/)** *(Completed)*
    - N-dimensional arrays, Series, DataFrames, and exploratory data analysis.
-4. **[04. Descriptive Statistics & Distributions](./04_Descriptive_Statistics/)** *(Completed)*
+4. **[02. Descriptive Statistics & Distributions](./02_Descriptive_Statistics/)** *(Completed)*
    - Statistical Moments (Mean, Variance, Skewness, Kurtosis) and Correlation (Spearman, Pearson).
    - Probability Distributions (Normal, Binomial, Poisson, Exponential, etc.) and PMF/PDF/CMF.
    - Distribution Comparison (KL Divergence, Jensen-Shannon Distance).
@@ -24,6 +24,9 @@ Here is the track record of the topics I am currently covering or have completed
    - Normality Checks (Shapiro-Wilk, Probplot, Histograms).
    - Parametric Tests (1-Sample, Independent, and Relative T-Tests).
    - Non-Parametric Tests (Mann-Whitney U) and Categorical Analysis (Chi-Square).
+6. **[05. Data Preprocessing](./05_Data_Preprocessing/)** *(Completed)*
+   - Handling Missing Values (Mean, Median, KNN Imputer), Encoding Categorical Data (One-Hot Encoding), and Feature Scaling (Standard, Min-Max, Robust).
+   - Outlier Detection (Z-Score) and Mathematical Transformations (Log, SQRT).
 
 ## 🧠 Core Concepts & Methodology
 - **Data Science Applications:** Image/Video Recognition, Speech Processing, Traffic Prediction, and Product Recommendations.
@@ -32,7 +35,7 @@ Here is the track record of the topics I am currently covering or have completed
 ## 🛠️ Tools & Technologies
 - **Language:** Python
 - **Environment:** Jupyter Notebook / VS Code (WSL/Ubuntu)
-- **Core Libraries:** NumPy, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn
+- **Core Libraries:** NumPy, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn, Scikit-Learn
 
 ---
 *Building this portfolio one commit at a time.*
