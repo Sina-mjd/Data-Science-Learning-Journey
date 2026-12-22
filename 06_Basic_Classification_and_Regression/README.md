@@ -22,11 +22,3 @@ This directory contains notebooks, code implementations, and notes covering foun
 
 ## Directory Structure
 
-```text
-06_Basic_Classification_and_Regression/
-├── README.md
-├── 01_linear_regression.ipynb
-├── 02_logistic_regression.ipynb
-├── 03_knn.ipynb
-├── 04_decision_trees.ipynb
-└── ...
