@@ -20,5 +20,5 @@ This directory contains notebooks, code implementations, and notes covering foun
 * **Regression Metrics:** MAE, MSE, RMSE, $R^2$ Score
 * **Classification Metrics:** Confusion Matrix, Accuracy, Precision, Recall, F1-Score, ROC-AUC
 
-## Directory Structure
+
 
