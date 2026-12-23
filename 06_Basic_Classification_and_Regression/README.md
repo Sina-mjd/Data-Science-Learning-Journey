@@ -20,13 +20,3 @@ This directory contains notebooks, code implementations, and notes covering foun
 * **Regression Metrics:** MAE, MSE, RMSE, $R^2$ Score
 * **Classification Metrics:** Confusion Matrix, Accuracy, Precision, Recall, F1-Score, ROC-AUC
 
-## Directory Structure
-
-```text
-06_Basic_Classification_and_Regression/
-├── README.md
-├── 01_linear_regression.ipynb
-├── 02_logistic_regression.ipynb
-├── 03_knn.ipynb
-├── 04_decision_trees.ipynb
-└── ...
